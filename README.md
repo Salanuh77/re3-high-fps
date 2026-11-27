@@ -136,7 +136,7 @@ Sorry for the inconvenience.
 
 When using premake, you may want to point GTA_III_RE_DIR environment variable to GTA3 root folder if you want the executable to be moved there via post-build script.
 
-Clone this fork's physics branch with `git clone --recursive --branch Salanuh77/high-fps-physics https://github.com/Salanuh77/re3-high-fps.git`. Then `cd re3` into the cloned repository.
+Clone the physics branch with `git clone --recursive --branch Salanuh77/high-fps-physics https://github.com/Salanuh77/re3-high-fps.git re3`. Then `cd re3` into the cloned repository.
 
 <details><summary>Linux Premake</summary>
 
